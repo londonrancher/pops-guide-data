@@ -1,14 +1,14 @@
 {
-  "lastChecked": "2026-11-28T15:47:04-06:00",
-  "lastCheckedUtc": "2026-11-28T21:47:04Z",
+  "lastChecked": "2026-11-29T13:21:04-06:00",
+  "lastCheckedUtc": "2026-11-29T19:21:04Z",
   "districts": [
     {
       "key": "lmud",
       "name": "Lakeway MUD",
-      "stage": 1,
+      "stage": null,
       "boilNotice": false,
       "fetched": true,
-      "fetchMethod": "httpx",
+      "fetchMethod": "playwright",
       "fingerprint": "4b4659255e1dbfcf",
       "changedAt": null,
       "url": "https://lakewaymud.org/",
