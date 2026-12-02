@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-09-01T11:07:45-05:00",
-  "lastCheckedUtc": "2026-09-01T16:07:45Z",
+  "lastChecked": "2026-12-02T04:41:04-06:00",
+  "lastCheckedUtc": "2026-12-02T10:41:04Z",
   "checks": {
     "walgreens24": {
       "label": "Walgreens 24-Hour Pharmacy (6200 William Cannon, Austin)",
@@ -13,15 +13,15 @@
       "label": "CVS 24-Hour Pharmacy (2402 Guadalupe St, Austin)",
       "phone": "+15124742323",
       "status": "stale",
-      "httpStatus": 503,
-      "evidence": "HTTP 503"
+      "httpStatus": 403,
+      "evidence": "HTTP 403"
     },
     "violetCrownVet": {
       "label": "Violet Crown Veterinary Specialists 24/7",
       "phone": "+15122842877",
       "status": "ok",
       "httpStatus": 200,
-      "evidence": "Join Violet Crown Specialty What Is a Veterinary Specialist 24/7 Emergency Care Critical Care Oncology Soft Tissue Surgery"
+      "evidence": "24/7 Emergency & Specialty Vet in Bee Cave & Austin | Violet C"
     },
     "gfiberAustin": {
       "label": "GFiber Austin buildout",
@@ -32,9 +32,9 @@
     },
     "lcraOSSF": {
       "label": "LCRA OSSF (septic) program",
-      "status": "stale",
-      "httpStatus": 403,
-      "evidence": "HTTP 403"
+      "status": "ok",
+      "httpStatus": 200,
+      "evidence": null
     },
     "ltfrPermits": {
       "label": "LTFR online permits portal",
