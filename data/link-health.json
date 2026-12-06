@@ -1,16 +1,16 @@
 {
-  "lastChecked": "2026-11-29T15:16:05-06:00",
-  "lastCheckedUtc": "2026-11-29T21:16:05Z",
+  "lastChecked": "2026-12-06T15:14:53-06:00",
+  "lastCheckedUtc": "2026-12-06T21:14:53Z",
   "sites": {
     "lakeway": "https://lakewayguide.com/",
     "hills": "https://thehillsguide.com/",
     "costabella": "https://costabellaguide.com/"
   },
   "unreachableSites": [],
-  "totalUrls": 162,
-  "probed": 127,
+  "totalUrls": 161,
+  "probed": 126,
   "skipped": 35,
-  "brokenCount": 3,
+  "brokenCount": 11,
   "broken": [
     {
       "url": "https://londonrancher.github.io/pops-guide-data/data/",
@@ -33,6 +33,82 @@
       ]
     },
     {
+      "url": "https://www.ltisdschools.org/",
+      "status": 403,
+      "method": "GET",
+      "error": null,
+      "sites": [
+        "costabella",
+        "hills",
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://www.ltisdschools.org/about/calendars",
+      "status": 403,
+      "method": "GET",
+      "error": null,
+      "sites": [
+        "costabella",
+        "hills",
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://www.ltisdschools.org/community/senior-gold-card-program",
+      "status": 403,
+      "method": "GET",
+      "error": null,
+      "sites": [
+        "hills"
+      ]
+    },
+    {
+      "url": "https://www.villageofthehills.org",
+      "status": null,
+      "method": null,
+      "error": "ConnectTimeout: timed out",
+      "sites": [
+        "hills"
+      ]
+    },
+    {
+      "url": "https://www.villageofthehills.org/2144/Mayor-and-City-Council",
+      "status": null,
+      "method": null,
+      "error": "ConnectTimeout: timed out",
+      "sites": [
+        "hills"
+      ]
+    },
+    {
+      "url": "https://www.villageofthehills.org/Archive.aspx",
+      "status": null,
+      "method": null,
+      "error": "ConnectTimeout: timed out",
+      "sites": [
+        "hills"
+      ]
+    },
+    {
+      "url": "https://www.villageofthehills.org/Archive.aspx?AMID=84&Type=Recent",
+      "status": null,
+      "method": null,
+      "error": "ConnectTimeout: timed out",
+      "sites": [
+        "hills"
+      ]
+    },
+    {
+      "url": "https://www.villageofthehills.org/FormCenter/Contact-Us-2/Public-Comment-for-Meetings-Council-or-C-46",
+      "status": null,
+      "method": null,
+      "error": "ConnectTimeout: timed out",
+      "sites": [
+        "hills"
+      ]
+    },
+    {
       "url": "https://www.warncentraltexas.org/",
       "status": 403,
       "method": "GET",
@@ -44,55 +120,28 @@
   ],
   "skippedUrls": [
     {
-      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "url": "https://www.pec.coop/",
       "sites": [
-        "costabella",
+        "hills",
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://members.invitedclubs.com/club/scripts/login/login.asp",
+      "sites": [
         "hills",
         "lakeway"
       ]
     },
     {
-      "url": "https://txlakewayweb.myvscloud.com/webtrac/web/splash.html?InterfaceParameter=WebTrac",
+      "url": "https://www.realtor.com/local/market/texas/travis-county/lakeway",
       "sites": [
         "lakeway"
       ]
     },
     {
-      "url": "https://www.spectrum.com/",
+      "url": "https://lakeway-tx.civicweb.net/Portal/MeetingSchedule.aspx",
       "sites": [
-        "costabella",
-        "hills",
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://lakewaymud.org/",
-      "sites": [
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://www.wcid17.org/water-restrictions-and-conservation/",
-      "sites": [
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://lakewaymud.org/about-us/service-area/",
-      "sites": [
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://www.facebook.com/groups/PreserveatLakeway/",
-      "sites": [
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://map.mypec.com/",
-      "sites": [
-        "hills",
         "lakeway"
       ]
     },
@@ -105,53 +154,26 @@
       ]
     },
     {
-      "url": "https://www.wcid17.org/",
-      "sites": [
-        "costabella",
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://portal.camanagers.com/login",
-      "sites": [
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://lakeway-tx.civicweb.net/Portal/MeetingSchedule.aspx",
-      "sites": [
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://www.zillow.com/lakeway-tx/",
-      "sites": [
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://lakewaytx-energovweb.tylerhost.net/apps/selfservice#/home",
-      "sites": [
-        "lakeway"
-      ]
-    },
-    {
-      "url": "https://members.invitedclubs.com/club/scripts/login/login.asp",
+      "url": "https://map.mypec.com/",
       "sites": [
         "hills",
         "lakeway"
       ]
     },
     {
-      "url": "https://www.ltfrpermits.com",
+      "url": "https://lakeway-tx.civicweb.net/Portal/CitizenEngagement.aspx",
       "sites": [
-        "costabella",
-        "hills",
         "lakeway"
       ]
     },
     {
-      "url": "https://www.pec.coop/",
+      "url": "https://www.facebook.com/groups/PreserveatLakeway/",
+      "sites": [
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://hurstcreekmud.org/",
       "sites": [
         "hills",
         "lakeway"
@@ -165,50 +187,80 @@
       ]
     },
     {
-      "url": "https://hurstcreekmud.org/",
+      "url": "https://www.ltfrpermits.com",
       "sites": [
+        "costabella",
         "hills",
         "lakeway"
       ]
     },
     {
-      "url": "https://lakeway-tx.civicweb.net/Portal/CitizenEngagement.aspx",
+      "url": "https://lakewaymud.org/",
       "sites": [
         "lakeway"
       ]
     },
     {
-      "url": "https://www.realtor.com/local/market/texas/travis-county/lakeway",
+      "url": "https://portal.camanagers.com/login",
       "sites": [
         "lakeway"
       ]
     },
     {
-      "url": "https://www.facebook.com/TheHillsCountryClub",
+      "url": "https://www.spectrum.com/",
       "sites": [
-        "hills"
+        "costabella",
+        "hills",
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "sites": [
+        "costabella",
+        "hills",
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://lakewaymud.org/about-us/service-area/",
+      "sites": [
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://lakewaytx-energovweb.tylerhost.net/apps/selfservice#/home",
+      "sites": [
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://www.zillow.com/lakeway-tx/",
+      "sites": [
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://www.wcid17.org/",
+      "sites": [
+        "costabella",
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://txlakewayweb.myvscloud.com/webtrac/web/splash.html?InterfaceParameter=WebTrac",
+      "sites": [
+        "lakeway"
+      ]
+    },
+    {
+      "url": "https://www.wcid17.org/water-restrictions-and-conservation/",
+      "sites": [
+        "lakeway"
       ]
     },
     {
       "url": "https://www.zillow.com/the-hills-tx",
-      "sites": [
-        "hills"
-      ]
-    },
-    {
-      "url": "https://www.googletagmanager.com/gtag/js?id=G-61J0DN1KPZ",
-      "sites": [
-        "hills"
-      ]
-    },
-    {
-      "url": "https://engage.goenumerate.com/s/thehillspoa",
-      "sites": [
-        "hills"
-      ]
-    },
-    {
-      "url": "https://www.realtor.com/local/market/texas/travis-county/the-hills",
       "sites": [
         "hills"
       ]
@@ -220,7 +272,7 @@
       ]
     },
     {
-      "url": "https://hurstcreekmud.org",
+      "url": "https://engage.goenumerate.com/s/thehillspoa",
       "sites": [
         "hills"
       ]
@@ -232,25 +284,37 @@
       ]
     },
     {
+      "url": "https://www.realtor.com/local/market/texas/travis-county/the-hills",
+      "sites": [
+        "hills"
+      ]
+    },
+    {
+      "url": "https://www.facebook.com/TheHillsCountryClub",
+      "sites": [
+        "hills"
+      ]
+    },
+    {
+      "url": "https://hurstcreekmud.org",
+      "sites": [
+        "hills"
+      ]
+    },
+    {
       "url": "https://www.facebook.com/groups/731772939060962",
       "sites": [
         "hills"
       ]
     },
     {
-      "url": "https://facebook.com/groups/costabellawaterfront",
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-61J0DN1KPZ",
       "sites": [
-        "costabella"
+        "hills"
       ]
     },
     {
       "url": "https://www.wcid17.org/contact/",
-      "sites": [
-        "costabella"
-      ]
-    },
-    {
-      "url": "https://www.realtor.com/realestateandhomes-search/Costa-Bella_Austin_TX",
       "sites": [
         "costabella"
       ]
@@ -262,7 +326,19 @@
       ]
     },
     {
+      "url": "https://facebook.com/groups/costabellawaterfront",
+      "sites": [
+        "costabella"
+      ]
+    },
+    {
       "url": "https://portal.camanagers.com/public?modal=login",
+      "sites": [
+        "costabella"
+      ]
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-search/Costa-Bella_Austin_TX",
       "sites": [
         "costabella"
       ]
