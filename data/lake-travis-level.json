@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T12:04:26-06:00",
-  "lastUpdatedUtc": "2026-12-18T18:04:26Z",
+  "lastUpdated": "2026-12-19T11:35:48-06:00",
+  "lastUpdatedUtc": "2026-12-19T17:35:48Z",
   "source": "waterdatafortexas.org",
   "sourceUrl": "https://www.waterdatafortexas.org/reservoirs/individual/travis",
-  "elevationFt": 680.67,
-  "elevationAt": "2026-12-18",
-  "percentFull": 99.4,
-  "percentAsOf": "2026-12-18",
+  "elevationFt": 680.62,
+  "elevationAt": "2026-12-19",
+  "percentFull": 99.3,
+  "percentAsOf": "2026-12-19",
   "conservationPoolFt": 681.0,
-  "heightAboveConservationPoolFt": -0.33
+  "heightAboveConservationPoolFt": -0.38
 }
