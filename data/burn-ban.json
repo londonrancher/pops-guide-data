@@ -1,10 +1,10 @@
 {
-  "lastChecked": "2026-12-30T14:48:41-06:00",
-  "lastCheckedUtc": "2026-12-30T20:48:41Z",
+  "lastChecked": "2026-12-31T12:51:50-06:00",
+  "lastCheckedUtc": "2026-12-31T18:51:50Z",
   "url": "https://www.traviscountytx.gov/fire-marshal/burn-ban",
-  "active": false,
+  "active": null,
   "fetched": true,
   "asOf": null,
-  "statusText": "No Burn Ban in Effect Outdoor burning is currently allowed in Travis County. Contact your local ESD for permit information. Always follow local fire safety guidelines.",
-  "evidence": "status banner says no burn ban / lifted"
+  "statusText": null,
+  "evidence": "status banner not found; status unknown"
 }
