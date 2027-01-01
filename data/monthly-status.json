@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-02T04:41:04-06:00",
-  "lastCheckedUtc": "2026-12-02T10:41:04Z",
+  "lastChecked": "2027-01-01T13:43:43-06:00",
+  "lastCheckedUtc": "2027-01-01T19:43:43Z",
   "checks": {
     "walgreens24": {
       "label": "Walgreens 24-Hour Pharmacy (6200 William Cannon, Austin)",
@@ -44,9 +44,9 @@
     },
     "voyentAlert": {
       "label": "Voyent Alert! community signup",
-      "status": "ok",
-      "httpStatus": 200,
-      "evidence": null
+      "status": "stale",
+      "httpStatus": 403,
+      "evidence": "HTTP 403"
     },
     "warnCentralTexas": {
       "label": "Warn Central Texas / CodeRed",
